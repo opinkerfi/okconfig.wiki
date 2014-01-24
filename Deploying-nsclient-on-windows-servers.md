@@ -7,7 +7,7 @@ You can use our copy of nsclient as a template for your own deployment. Steps to
 ```
 # Get nsclient 32-bit and 64-bit copies from opinkerfi github repo:
 cd /opt
-git clone http://github.com/opinkerfi/misc
+git clone https://github.com/opinkerfi/misc
 
 # Copy nsclient to where okconfig expects it to live:
 cp -r misc/nsclient/src /usr/share/okconfig/client/windows/nsclient
