@@ -15,6 +15,9 @@ yum install -y okconfig nagios-plugins-* nagios-okplugin-* check*health --skip-b
 # check_oracle_health needs oracle libraries to be installed. If you do not have those dependencies
 # some plugins will not work
 
+# If your nagios.cfg is in an unusual location, you need to edit okconfig.conf and update paths manually
+vim /etc/okconfig/okconfig.conf
+
 # Test the installation
 okconfig verify
 
