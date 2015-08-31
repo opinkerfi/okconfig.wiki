@@ -1,5 +1,4 @@
-# Creating SSH keys
-
+### Creating SSH keys
 SSH keys should be in /var/spool/nagios/.ssh and owned by nagios:
 
 ```
@@ -8,7 +7,8 @@ ssh-keygen -f /var/spool/nagios/.ssh/id_rsa
 chown nagios:nagios /var/spool/nagios/.ssh -R
 ```
 
-Test remote agent install with keys:
+### Testing
+Remotely install the agent on localhost:
 ```
 cat /var/spool/nagios/.ssh/id_rsa.pub >> /root/.ssh/authorized_keys
 ```
