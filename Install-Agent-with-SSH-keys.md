@@ -13,14 +13,8 @@ Remotely install the agent on localhost:
 cat /var/spool/nagios/.ssh/id_rsa.pub >> /root/.ssh/authorized_keys
 ```
 
-***
-
 ![](https://i.imgur.com/ok9MX92.png)
 
-***
-
 If it works, you should see something like this:
-
-***
 
 ![](https://i.imgur.com/vsqI0qU.png)
