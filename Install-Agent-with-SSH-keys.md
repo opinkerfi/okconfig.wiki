@@ -24,5 +24,3 @@ If it works, you should see something like this:
 ***
 
 ![](https://i.imgur.com/vsqI0qU.png)
-
-***
