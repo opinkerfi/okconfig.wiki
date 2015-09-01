@@ -1,5 +1,5 @@
 ### Creating SSH keys
-SSH keys should be in /var/spool/nagios/.ssh and owned by nagios:
+SSH keys should be in the home dir for nagios, which is typically /var/spool/nagios/.ssh and owned by nagios:
 
 ```
 mkdir /var/spool/nagios/.ssh
