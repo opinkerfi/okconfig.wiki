@@ -86,6 +86,21 @@ add a new contact
 ### listtemplates
 List all available templates
 
+```
+-bash-4.2$ okconfig listtemplates |head -10
+apc-netbotz
+ipa
+drbd
+mysql
+nagios
+apc-ups
+counter-mssql
+ironport
+ciscoasa
+linux
+-bash-4.2$
+```
+
 ### listhosts
 List all hosts
 ```
